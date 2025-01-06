@@ -7,7 +7,9 @@ I had to put in the USB VID and PID for each radio supported.  Today I have pred
 I found 1 source of VID/PID for the 9700 online, I put it into the code.  I do not have an IC-9700 to test with so someone will need to confirm I have the right info for the 9700.  You can look it up in Device Manager, open the properties for the serial comm port, look at the events tab.  In the Details box text will be the VID and PID info.  Here is what I found, it may not be correct:
  
 IC-9700 Serial Port Properties
+
 USB_DEVICE_VID          (0x10C4)
+
 USB_DEVICE_PID          (0xEA60) 
 
 This decoder will have 6 outputs for band select and 6 for PTT Output.  
