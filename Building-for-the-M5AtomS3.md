@@ -113,7 +113,7 @@ Maybe it will work. If not, I then delete the build folder.
 
 Sometimes I exit VS Code and start again.  I often see a notification pop up in the lower right corner asking if you want to Generate json.  This often fixes things.  Setting the esp32s3 usually works and compiles work again.
 
-
+When it compiles you will see a lot of warnings.  These can be ignored.  Most all are deprecated graphics library arguments for color.  Will figure out how to fix them someday.
 
 
 
