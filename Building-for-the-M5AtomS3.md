@@ -78,5 +78,46 @@ Here is a sample error.  The notification is generic.  Examine the Terminal text
 
 I removed "include" at the end of line 3
 
+![{26ECEB31-56A4-4CCD-AB38-FD0A88DA4B20}](https://github.com/user-attachments/assets/12964a48-e93d-499b-87e5-b5488e32b4f4)
+
+Cntl-E and press D to build and flash.  Or click on the wrench icon in the toolbar to just compile.    
+
+![{06F62A67-21AE-409C-B397-F355F7E182E6}](https://github.com/user-attachments/assets/0df084d6-1559-4ad3-b6db-c5999ee8d4b7)
+
+
+Hopefully no more errors if you are lucky.  I seem to get a lot of them, especially after starting up the Visual Studio editor and opening the project folder.
+
+One of the remedies that can help at times is to re-run Configure Extension.  Some time it makes things worse. but usually not.
+
+![{1C10BD44-B80D-4CC1-AE46-2C1F2DD3256D}](https://github.com/user-attachments/assets/eca110d5-c4c3-448e-9204-6498f22edf55)
+
+![{8746E3E9-4BA1-4BB7-9DAE-E50F438012AC}](https://github.com/user-attachments/assets/5ae2d481-0e94-4e0a-99a1-857b8afa13f6)
+
+![{9E47A590-A53A-4A6A-9536-DA77ED479313}](https://github.com/user-attachments/assets/c5f48f75-ecf7-4407-89eb-9b31dde02508)
+
+![{018E4013-898B-4D0E-9FD4-83A1F9BAF272}](https://github.com/user-attachments/assets/9613d39d-74c8-4721-907c-bea2b324ed34)
+
+I always choose the same button hoping to avoid messing things up.  Here I choose the middle option with idf-git\2.39.2  because that seems to work and choosing something else breaks things.
+
+![{545A4DEC-9181-44E3-8C45-EAB9AB2EB515}](https://github.com/user-attachments/assets/d2272717-cbdd-4c9b-bda4-d3332fae3846)
+
+Choose set device target
+
+![{AC36F9B9-9101-4CC3-B30D-A8C59C18021E}](https://github.com/user-attachments/assets/de3793b9-4585-48b7-8146-219a4ce75efb)
+
+
+Maybe it will work. If not, I then delete the build folder.
+
+![{32BDE59C-1565-479D-B5F0-4243AE5E68EC}](https://github.com/user-attachments/assets/fdec7384-4ae4-48dd-8003-1e12536b0faf)
+
+
+Sometimes I exit VS Code and start again.  I often see a notification pop up in the lower right corner asking if you want to Generate json.  This often fixes things.  Setting the esp32s3 usually works and compiles work again.
+
+
+
+
+
+
+
 
 
