@@ -4,12 +4,13 @@ With all my decoder projects, you can simply edit the patterns in the code to pr
 At my last QTH, I had 5-band transverter with 4 of the 5 bands going to high power amps.  Each amp used a 12V power-on signal, I activated 1 at a time.  144 and 1296 had dedicated antennas.  222, 432 and 903 shared a common feedline to a LPDA.  Each antenna had a bidirectional coupler for SWR.
 
 On band change:
-1.	1 PA was powered up
-2.	Amp or barefoot transverter output switched to the common feedline if it was 222, 432, or 903
-3.	The appropriate coupler lines (fwd and ref power) were switched to the dual channel power detector inputs
-4.	Finally, PTT was passed along to the transverter and all of the amps (only 1 was powered on).
+1. One PA was powered up
+2. Transverter band selected
+3. Amp (or barefoot transverter output for 903) switched to the common feedline if it was 222, 432, or 903
+4. The appropriate coupler output lines for fwd and ref power (1 coupler per antenna feedline) were switched to the dual channel power detector inputs using a SP5T switch on each coupler output line.
+5. Finally, PTT was passed along to the transverter and to all of the amps which were connected in common through diodes.  Since only 1 amp was powered on at a time, common PTT worked here.  The diodes blocked differing voltage, 5, 12, or 28V from back feeding each other.
 
-As I changed antenna config over time, I simply edited the assigned bit pattern and activated multiple ports as needed by editing and compiling, or later using a Python app on my desktop.
+As I changed antenna config over time, I simply edited the assigned bit pattern and activated multiple ports as needed by editing and compiling, or later, using a Python app on my desktop.
 
 For illustration, the particular band decoder used in the above scenario can be programmed by editing a config file and recompile, the same we will do for this project for now (details further down), but it is also USB or LAN connected, and the Python desktop app UI is used to set the patterns into EEPROM for you.  I chose ‘custom’ mode to do the above scenario.  Note the byte patterns in the fields below.  They are decimal numbers but viewed in binary or hex format, they are placing 1 or 0 onto each of the 8 pins per port - per band.  Some patterns will be applied to each band.
 
