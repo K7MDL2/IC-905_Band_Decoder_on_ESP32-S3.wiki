@@ -32,7 +32,7 @@ This is what I call the back panel.  External 12V and the 15 pin IO connector.  
 
 ![20250108_233858](https://github.com/user-attachments/assets/9a9e46be-e43f-440d-bb90-2b2bd4f23c32)
 
-Now to wire the 1 pin connector via the I/O chips.  
+Now to wire the 15-pin connector via the I/O chips which will be about 30-40 jumper wires to solder to finish this, not counting the final display solution.
 
 Display: I have a spot behind the CPU for a 4-pin socket to mount an OLED display under the box top.  The idea is I could cut a rectangular hole and elevate the OLED to fit just below the box and line up with the hole.  Optionally, I can use 8 LEDs for power ON, PTT in, and 6 band outputs.  These use more power and since the box is not a split body, the LEDs will sit just below the holes in the case above them, not though them.  Could mount the OLED in a surface mount 3D printed bezel and just pass the cable through a hole.  
 
