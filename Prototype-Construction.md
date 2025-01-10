@@ -75,6 +75,8 @@ The LED board is supported very well by a thick solid bus wire at one corner, th
 
 Drilled the 8 LED holes.  Would be nicer if they extended through the holes but not happening with a slide-in case.  They are still easy to see and I can crank up the brightness.  They have a narrow light emission angle so do not show much light through the adjacent LEDs but I slid heat shrink tube over them anyway after this picture was taken.
 
+![20250110_153512](https://github.com/user-attachments/assets/22a6a372-cb1e-4f7e-a808-31f9f0bbcf35)
+
 No label yet but here is 5.7G band lit.
 
 ![20250110_121431](https://github.com/user-attachments/assets/1551ad59-ddf7-4070-a8bb-ba4227e13124)
