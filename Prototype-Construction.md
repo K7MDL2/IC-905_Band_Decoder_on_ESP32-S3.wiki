@@ -87,6 +87,11 @@ No label yet but here is 5.7G band lit.
 
 ![20250110_121430](https://github.com/user-attachments/assets/0de0dd5b-3d64-4328-b804-beb14f333904)
 
+Now with labels applied.
+
+![20250110_130504](https://github.com/user-attachments/assets/67d825d3-a3d1-4101-ae4a-0625f4f013e8)
+
+
 I have not connected the 10G and green power on LEDS yet.
 
 Need to finish the wiring between the CPU and UNL2803s and the 2803s to HD15 connector.  Then hook up some 28V and 12V relays for testing.  The ULN2803 has a flywheel diode on each output tied to a common pin.  I will leave this pin unconnected to allow for different voltages.  If it were tied to 12V and there was a 28V source (relay or pullup V) on one of the output pins it would dump through the diode into the 12V supply.
