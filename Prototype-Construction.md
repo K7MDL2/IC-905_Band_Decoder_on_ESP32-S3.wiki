@@ -53,7 +53,11 @@ The firmware is completely function and appear ready to test in in actual use. T
 
 LED install details:
 
-I seated the miniature LEDs on a narrow piece of proto board to keep them perfectly aligned so they would show through holes to be drilled above them.  Hand drilling those holes by hand as accurately will be much harder.  the LED are almost touching the underside of the case top side. Since this case is not split body, there is no good way to have the LEDs poke up through the top holes and also be mounted to the board with slides out.  Before I commit to a PCB I will try to locate a suitably small split body box.  THE PCB has to be sized to fit that box correctly.
+I seated the miniature LEDs on a narrow piece of proto board to keep them perfectly aligned so they would show through holes to be drilled above them.  Hand drilling those holes by hand as accurately will be much harder.  the LED are almost touching the underside of the case top side. Since this case is not split body, there is no good way to have the LEDs poke up through the top holes and also be mounted to the board with slides out.  Before I commit to a PCB I will try to locate a suitably small split body box.  The PCB has to be sized to fit that box correctly.
+
+Here is how I put together the LED module.  It spaces the LEDs evenly. The back side has a ground bus wire running the length of the board.  Between the ground bus and the cathode of each LED (0.1") is a 200ohm 0603 size SMD resistor.  The current is <1ma.  
+
+The CPU pins for each LED is set for 4KHz PWM with a duty cycle around 8 to 12% to cut down the very bright clear LEDs.  They are rated for 20ma at full tilt.  Do not need them at full bright and I only have a 100ma 5V regulator.  The board draws <= 80ma, close to 60-70ma.  It is nice to be able to dial in the brightness for dark or outdoor situations, back of a vehicle and not blind you in the process.  I will put a pot on the PCB (and my prototype) to allow easy adjustment.
 
 ![20250109_223303](https://github.com/user-attachments/assets/dad234a5-21e5-4760-a30f-47b491fe0eff)
 
@@ -65,16 +69,27 @@ Here you can see the underside of the LED mezzanine board and the copper GND bus
 
 ![20250109_223228](https://github.com/user-attachments/assets/8d2ef770-9a47-4e90-8418-552f7ee45b09)
 
-The board is supported very well by a thick solid bus wire at one corner, the 8 anodes, and 2 CPU header pins extended up from the PCB.  They were pushed up because there are no protoboard PCB holes under them.  I pushed them up and left them untrimmed in case I needed to attach wires to them.  Now they support a board, convenient.
+The LED board is supported very well by a thick solid bus wire at one corner, the 8 anodes, and 2 CPU header pins extended up from the PCB.  They were pushed up because there are no protoboard PCB holes under them.  I pushed them up and left them untrimmed in case I needed to attach wires to them.  Now they support a board, convenient.
 
 ![20250109_223332](https://github.com/user-attachments/assets/3777a1f1-47f0-48f9-a3f4-4bfaf96277bb)
 
+Drilled the 8 LED holes.  Would be nicer if they extended through the holes but not happening with a slide-in case.  They are still easy to see and I can crank up the brightness.  They have a narrow light emission angle so do not show much light through the adjacent LEDs but I slid heat shrink tube over them anyway after this picture was taken.
 
-Need to finish the wiring between the CPU and UNL2803s and the 2803s to HD15 connector.  Then hook up some 28V an 12V relays for testing.  The ULN2803 has a flywheel diode on each output tied to a common pin.  I will leave this pin unconnected to allow for different voltages.  If it were tied to 12V and there was a 28V source (relay or pullup V) on one of the output pins it would dump through the diode into the 12V supply.
+No label yet but here is 5.7G band lit.
 
-Here is how I put together the LED module.  It spaces the LEDs evenly. The back side has a ground bus wire running the length of the board.  Between the ground bus and the cathode of each LED (0.1") is a 200ohm 0603 size SMD resistor.  The current is <1ma.  
+![20250110_121431](https://github.com/user-attachments/assets/1551ad59-ddf7-4070-a8bb-ba4227e13124)
 
-The CPU pins for each LED is set for 4KHz PWM with a duty cycle around 8 to 12% to cut down the very bright clear LEDs.  They are rated for 20ma at full tilt.  Do not need them at full bright and I only have a 100ma 5V regulator.  The board draws <= 80ma, close to 60-70ma.  It is nice to be able to dial in the brightness for dark or outdoor situations, back of a vehicle and not blind you in the process.  I will put a pot on the PCB (and my prototype) to allow easy adjustment.
+5.7G in TX active - Red is PTT-In lamp.
+
+![20250110_121439](https://github.com/user-attachments/assets/f19ec4d6-37b2-4506-9c0a-dd8c5a77e47e)
+
+144 band with TX
+
+![20250110_121430](https://github.com/user-attachments/assets/0de0dd5b-3d64-4328-b804-beb14f333904)
+
+I have not connected the 10G and green power on LEDS yet.
+
+Need to finish the wiring between the CPU and UNL2803s and the 2803s to HD15 connector.  Then hook up some 28V and 12V relays for testing.  The ULN2803 has a flywheel diode on each output tied to a common pin.  I will leave this pin unconnected to allow for different voltages.  If it were tied to 12V and there was a 28V source (relay or pullup V) on one of the output pins it would dump through the diode into the 12V supply.
 
 One odd mishap I encountered today.  I had a bag of AMS1117-5.0 voltage regulator modules. I have used them many times including my 705 Xvtr box I am still building.  3 of them failed with a short putting 14.2VDC straight into my CPU 5V input pin.  I have some working right beside this project.  All measured 7Kohms before install between Vin and Vout pins.  After applying 14V, they were near 0ohms. The 4th I ramped up the voltage and it worked until about 14V input then it too shorted.  These are supposed to handle 18V.  Afterwards I tried to get the onboard RGB LED working (pin 48 and a solder jumper on the module.  It did not. It did work on 2 other boards.  I measured 4.7V input to the LED and on the LED output pin with no light emitting.  The other boards were the same. Possible bad LED?  The IO pins are 3.3V so this was concerning.  I shorted the output to GND and the green LED came on.  The power for the RGB comes off the input to the 3.3V regulator nearby.  The official DevKitC-1 uses 3.3V.  I later found pictures of my boards and schematics verifying 4.7V is the way these are. The I remembered the 14V short.  The 3.3V regulator (rated to 7V) protected the CPU. The RGB was on the input side so it got partially toasted.  No matter, no one will see it once it is inside the case, plus the green works.
 
