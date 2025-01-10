@@ -1,6 +1,6 @@
-Jan 10, 2025  (newest is at bottom)
+Updated Jan 10, 2025 - newest is at bottom
 
-Got my aluminum box and started the construction of a prototype band decoder for the IC-905.  I plan to design a PCB following successful testing.
+Jan 8, 2025: Got my aluminum box and started the construction of a prototype band decoder for the IC-905.  I plan to design a PCB following successful testing.
 
 I found 3 small proto boards that fit into the enclosure PCB slots and I cut one in half to fit the length.  The CPU pin headers link the middle and half board together, and heavy bus wire links the last board (the IO interface board) to the group.  I am thinking I may design the PCB to do similar allowing the IO board to be swapped out for different types of drivers.  Hi-side, Low-side, both-sides, opto, etc.  Vertical heigh is limited by design, so I elected to solder the boards.  It a CPU module goes bad, I will just cut it out and desolder the pins left in the board, they are only $7.
 
