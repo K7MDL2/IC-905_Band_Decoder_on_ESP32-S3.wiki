@@ -2,7 +2,7 @@ Details on parts to build your own.  Under construction
 
 As long as the ESP32-S3 CPU module of choice has enough output pins, either natively or through an i2c extender module, and it has at least one USB port that supports OTG, it should be usable. 
 
-This is the clone ESp32-S3-DevKitC-1 board I used.  It is a N8/R8 version.  I got a 3-pack for $18 off Amazon.
+This is the clone ESp32-S3-DevKitC-1 board I used.  It is a N8/R8 version.  I got a 3-pack for $18 off Amazon.  The N8 version with no PSRAM should work as well.  The extra RAM require IO pins and we do not require the extra RAM for this project.  The current image size is only 354Kbytes.
 
 https://mischianti.org/vcc-gnd-studio-yd-esp32-s3-devkitc-1-clone-high-resolution-pinout-and-specs
 
