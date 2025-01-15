@@ -1,4 +1,6 @@
 
+Updated 15 Jan 2025
+
 With all my decoder projects, you can simply edit the patterns in the code to produce any output activation pattern you need.  I default to one pi per band but you can do weird stuff just as easily.
 
 At my last QTH, I had 5-band transverter with 4 of the 5 bands going to high power amps.  Each amp used a 12V power-on signal, I activated 1 at a time.  144 and 1296 had dedicated antennas.  222, 432 and 903 shared a common feedline to a LPDA.  Each antenna had a bidirectional coupler for SWR.
@@ -20,11 +22,11 @@ Given these ESP32-S3 CPUs are BLE and WiFi enabled, it is possible to do a simil
 
 For now, we will just edit some lines for each Band Decoder Output and PTT Output in a file and compile. These are in Decoder.h.
 
-![image](https://github.com/user-attachments/assets/bc1bb806-ed87-48d2-a8df-04c407fb6a42)
+![{14981730-04A9-4C0F-8108-F64D4FCFAC57}](https://github.com/user-attachments/assets/ca794c8a-1651-4371-b208-7df738609e0d)
 
 Above are the CPU pin assignment to 13 functions - 6 band enable outputs, 6 PTT outputs, and 1 PTT input. These pin numbers will be fixed once the CPU is wired, but within each group of output types, you can swap pins.  Normally you won't want to do this as it would alter the connector labeling or worse.
 
-![{A01D0695-685D-442D-B70E-13F21483C73E}](https://github.com/user-attachments/assets/9f4b5ff5-4317-4718-8a3d-e0cafac9f3c3)
+![{5CA21243-BD16-4031-BF83-65074BECDFA6}](https://github.com/user-attachments/assets/4cf408d4-e1e4-41cb-8f59-69a32d1c10e7)
 
 The above is where the magic happens.  The pins are mapped into groups of 6 here, one for Band Select and one for PTT Output.  
 
