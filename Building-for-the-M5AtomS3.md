@@ -2,18 +2,13 @@
 
 ### Enable AtomS3 in the code
 
-Uncomment $define ATOMS3 located in the main file.   This will activate appropriate M5 library and display code.
+Uncomment #define ATOMS3 located in the main header file.   This will activate appropriate M5 library and display code.
 
-![{4E0A9EE1-C7FF-4F2E-B9B6-036C485145F2}](https://github.com/user-attachments/assets/bf0bd230-8fd7-46e4-9651-89a896cc1eb5)
-
-becomes this
-
-![{AEEBEB7F-CE8B-4CF0-8220-B7B4AEAEA9C1}](https://github.com/user-attachments/assets/e4f368aa-72fb-4600-86f6-c401600dbddc)
-
+![{42879A7E-8410-4A12-A249-689B31911433}](https://github.com/user-attachments/assets/7e657a21-e0b6-40d8-aba4-26cb3209c488)
 
 ### Set your com port 
 
-Hold the AtomS3 reset button for 3-4 seconds.  Watching device manager Serial ports list, you should see your CPU show up.  Here it appears as COM14
+Hold the AtomS3 reset button for 3-4 seconds and let go.  Watching device manager Serial ports list, you should see your CPU show up.  Here it appears as COM14
 
 ![{E87E6233-ED9F-42B1-AA3E-B14153509ACE}](https://github.com/user-attachments/assets/32450b06-ae61-4567-8a4e-192529e521c7)
 
@@ -62,23 +57,7 @@ You will get a list of 3 model options:  Pick the first, (via built-in debug via
 ![{D6B6ACD2-AA14-4569-9CB0-5F20152A359A}](https://github.com/user-attachments/assets/accb6338-11e1-49dd-bb31-28ec211618ee)
 
 
-The IDE should run some update notifications successfully.   It is not unusual for setting the target to fail though.
-
-![{D3703C40-8CA3-42C3-9C86-7D09C30BFD45}](https://github.com/user-attachments/assets/bcfb6bd0-607c-4538-8479-45a1fbe2f050)
-
-or this one
-
-![{C38E5207-FD2F-44F3-8876-D2587ED11FC4}](https://github.com/user-attachments/assets/ac0c8b34-8618-4d80-a843-23310998217c)
-
-Here is a sample error.  The notification is generic.  Examine the Terminal text for details.  Here the problem is the CMake does not like a directory I added "include" in the CMakeLists.txt file.
-
-![{651CA2EB-78DD-485D-9B73-71AD756CF477}](https://github.com/user-attachments/assets/9c97fa2d-c66f-46d2-812f-b84c1def6a89)
-
-![{B711424E-A973-456D-B799-F245AB50AE83}](https://github.com/user-attachments/assets/6b3c96cf-b54e-4bd9-a9cf-1f4e5b3bdd9a)
-
-I removed "include" at the end of line 3
-
-![{26ECEB31-56A4-4CCD-AB38-FD0A88DA4B20}](https://github.com/user-attachments/assets/12964a48-e93d-499b-87e5-b5488e32b4f4)
+The IDE should run some update notifications successfully.  
 
 Cntl-E and press D to build and flash.  Or click on the wrench icon in the toolbar to just compile.    
 
