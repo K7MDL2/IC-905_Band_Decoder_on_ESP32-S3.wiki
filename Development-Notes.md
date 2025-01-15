@@ -1,6 +1,10 @@
-### Updated January 11, 2025
+### Updated January 14, 2025
 
-Added a vertical 20K (not critical) pot on the back panel to adjust LED brightness.  Added ADC code to read pot position for easy field LED brightness adjustment.  These things can get blindingly bright.   Helps with in-vehicle, night and day usage.  Drilled the LED holes and mounted 8 LEDs, got them all working proper. Code is fully functional, I just need to finish wiring up the buffer and rear 15 pin connector.  Saving the most tedious for last.  I used 165ohm resistors on my 20ma rated mini-LEDs, the green is lower voltage and could use a larger resistor value to better match the brightness of the blue and red LEDs. It is too hard to reach the resistors in the prototype to change it. I compensated for that in the code with the green (Pwr_On Status) LED set to the brightness level/3.  For the PCB I will use a larger value resistor and remove the /3 adjustment.  Investigating using a 3D printed case.
+Now works with any radio CI-V address and USB VID/PID combo.  CI-V address is detected at startup.  You enable it by setting the radio address = 0.  You can still specify a particular address if you want.
+
+There is now a prebuilt image zip file and a Wiki page to explain how to flash your CPU with a firmware download.  There is no need to install the dev environment with this if you are not into programming.
+
+Added a vertical 20K (not critical) pot on the back panel to adjust LED brightness.  Added ADC code to read pot position for easy field LED brightness adjustment.  These things can get blindingly bright.  Helps with in-vehicle, night and day usage.  Drilled the LED holes and mounted 8 LEDs, got them all working proper. Code is fully functional, I just need to finish wiring up the buffer and rear 15 pin connector.  Saving the most tedious for last.  I used 165ohm resistors on my 20ma rated mini-LEDs, the green is lower voltage and could use a larger resistor value to better match the brightness of the blue and red LEDs. It is too hard to reach the resistors in the prototype to change it. I compensated for that in the code with the green (Pwr_On Status) LED set to the brightness level/3.  For the PCB I will use a larger value resistor and remove the /3 adjustment.  Investigating using a 3D printed case.
 
 Jan 9 2025: Removed all (unfinished) OLED code and added 8 LED PWM pins for 8 LEDs. Power ON, PTT IN, and 6 Band LEDs. Each Band LED will (eventually) flash when that PTT is active. The PWM allows for easily configurable brightness. Now wiring up the 8 LEDs.
 
