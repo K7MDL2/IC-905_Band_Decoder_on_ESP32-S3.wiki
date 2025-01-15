@@ -1,3 +1,9 @@
+Update 14 January 2025 
+
+I now auto-detect the CI-V radio address at startup.  I also allow connection to any USB VID/PID so that radio address configuration is no longer required.  To enable auto-detect, the radio address is to 0 in the code.  You can force it to a particular model by setting the address and recompiling.
+
+Old Info follows
+
 I had to put in the USB VID and PID for each radio supported.  Today I have predefined 3 radios that you can choose with a single $define at compile time.  They are
 
 1. IC-905 (default)
