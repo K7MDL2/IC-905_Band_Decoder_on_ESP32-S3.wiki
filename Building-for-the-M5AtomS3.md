@@ -90,7 +90,7 @@ Maybe it will work. If not, I then delete the build folder.
 ![{32BDE59C-1565-479D-B5F0-4243AE5E68EC}](https://github.com/user-attachments/assets/fdec7384-4ae4-48dd-8003-1e12536b0faf)
 
 
-Sometimes I exit VS Code and start again.  I often see a notification pop up in the lower right corner asking if you want to Generate json.  This often fixes things.  Setting the esp32s3 usually works and compiles work again.
+Sometimes I exit VS Code and start again.  I often see a notification pop up in the lower right corner asking if you want to Generate json.  Ignore this, it can only be done after setting the correct esp target. Set the esp32s3 and this usually works, it rebuilds the CMake files and compiles.  You can alo run 'idf.py --reconfigure' on the command line.
 
 When it compiles you will see a lot of warnings.  These can be ignored.  Most all are deprecated graphics library arguments for color.  Will figure out how to fix them someday.
 
