@@ -4,7 +4,7 @@ As long as the ESP32-S3 CPU module of choice has enough output pins, either nati
 
 I plan to produce a PCB and have settled on a set of hardware to fit inside a 2.5" x 4" x 1" enclosure.  I decided to use 8 LEDs for status rather than the OLED display but one can be added later using the ic2 bus.
 
-Below is the link to the clone ESP32-S3-DevKitC-1 board I used.  It is a N8/R8 version.  Not using the PSRAM so can use a lesser version.  I got a 3-pack for $18 off Amazon.  The N8 version with no PSRAM should work as well.  The current image size is only 354Kbytes.
+Below is the link to specs that match the clone ESP32-S3-DevKitC-1 N16R8 board I got online, 3 for $18. Not using the PSRAM so can use a lesser version.  The N8 version with no PSRAM should work as well.  The current image size is only 354Kbytes.  The 32K version (N32R8) is a bit different but might also work.
 
 https://mischianti.org/vcc-gnd-studio-yd-esp32-s3-devkitc-1-clone-high-resolution-pinout-and-specs
 
