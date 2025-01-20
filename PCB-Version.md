@@ -68,6 +68,8 @@ This was a recent addition to the project scope.  I was thinking about my tempo
 
 This is a simple low-cost BCD 3-wire + PTT into a 1-of-8 decoder.  There are actually 2 decoder chips in parallel, 8 Band outputs and 8 PTT outputs, the PTT is connected to the enable input of the PTT decoder chip.  All that is needed is to reprogram the USB Band Decoder to put out BCD and PTT on 4 of the 12 outputs.  The USB decoder LEDs will still indicate the correct band since they are separate and programmable.  Other wires are used for 12V, GND, and optional 24V.  The board is a small 40mm x 140mm board with 3x 4mm dia mounting holes (6/32 screw will fit).  It uses 3x right angle "pluggable terminal blocks" for easy field wire install. I ordered versions with securing screws.
 
+## General
+
 Both boards use open collector ULN2803A octal drivers.   I have diode protected weak pullups to 5V on the inputs.  There are 0ohm resistors you can replace with something suitable if driving with more than 5V.
 
 Most of the parts are hardware and I chose through hole parts which save space over SMD hardware parts since the leads are under the part and not out at the side and back.  The part count is relatively small and assembly is pretty easy and won't take much time. 
