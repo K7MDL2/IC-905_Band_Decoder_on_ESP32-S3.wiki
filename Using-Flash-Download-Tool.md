@@ -16,7 +16,12 @@ https://www.amazon.com/dp/B0CKXJLP4B?th=1
 
 Assuming you have compatible hardware, lets flash the firmware onto it.
 
-Below is the Flash Download Tool screen shot from my system.
+Below is the Flash Download Tool screen shot from my system.   Unzip the flash tool and run flash_download_tool_3.9.5.exe (or newer version possibly).   It will raise a small dialog box wih 3 choices.
+![{11EE2525-32FA-42C0-9AFE-87D05A87A9ED}](https://github.com/user-attachments/assets/a3a1f0e7-0314-4eac-a471-7839ec38832c)
+
+1. Choose Chip Type = ESP32-S3
+2. WorkMode = Develop
+3. LoadMode = UART
 
 ![image](https://github.com/user-attachments/assets/ac806607-01e8-4fe2-af3a-e75f1196376e)
 
@@ -53,3 +58,4 @@ The zip file will have a readme file with the filenames and offset numbers to en
 ![{F46006EF-CF66-4BA5-B798-319B4A8A519B}](https://github.com/user-attachments/assets/260f4e49-5fa6-4f72-8b2d-4906197df740)
 
 You can see frequency, the output port GPIO pin patterns that are sent for band and PTT groups of pins.
+
