@@ -1,4 +1,6 @@
-Updated Update 23 Jan 2025: 20 sets of PCBs arrived today early.  
+### Updated Update 23 Jan 2025
+
+20 sets of PCBs arrived today early.  
 
 ![20250123_123705](https://github.com/user-attachments/assets/439ef68b-d986-4bab-92c9-cd592de17d4c)
 
@@ -8,15 +10,21 @@ Assembled and tested the main board.  Only missing 1 4-pin connector and resetta
 
 ![20250123_183439](https://github.com/user-attachments/assets/d1f0d048-ca44-4bd0-9cd6-5f118142f0a2)
 
+The 2x20 pin header footprint is not used today.  There are shorting traces between the pair of holes.  The idea is that you can cut the IO module from the main board and replace it with a different kind of IO.  Opto, high side driver, custom.  Then wire jumper the holes or use a 2x20 pin header with 20 shorting blocks.  In future PCB orders I may just make them 2 separate boards.  This order for 20 sets was about $77. Half of that was shipping.  Roughly $4 a board set shipped.  Making it 3 boards will probably add another $16-$18, the new board itself is probably only $2 of that.  2x20 pin header another $1.   For a $3000 radio, small beans...
+
 ![20250123_183456](https://github.com/user-attachments/assets/e8639d9b-7787-4a28-b524-085644753722)
 
 ![20250123_183544](https://github.com/user-attachments/assets/ea8b9c42-d7e5-4be6-9553-d8e466344001)
 
-The 2x20 pin header footprint is not used today.  There are shorting traces between the pair of holes.  The idea is that you can cut the IO module from the main board and replace it with a different kind of IO.  Opto, high side driver, custom.  Then wire jumper the holes or use a 2x20 pin header with 20 shorting blocks.  In future PCB orders I may just make them 2 separate boards.  This order for 20 sets was about $77. Half of that was shipping.  Roughly $4 a board set shipped.  Making it 3 boards will probably add another $16-$18, the new board itself is probably only $2 of that.  2x20 pin header another $1.   For a $3000 radio, small beans...
+I like using the 15 pin D-Sub breakouts. No soldering and easy to change wiring in the field or just put a test probe onto a pin.
+
+![20250123_194510](https://github.com/user-attachments/assets/b92a8884-3944-4ddd-a13e-8f8206985ff5)
 
 Updated the firmware for the new GPIO pin assignments.  #define PROTOTYPE switches back to the prototype build configuration.  The Hammond enclosure and the other parts should be here in 2 days.  In theory the PCB should slide right in perfect.  I have some 1/2" long LED light pipes to try out so I mounted the LEDs onto the PCB.
 
-21 Jan 2025 - PCBs are done and have shipped today.  Should see them in a few days.   Added code to flash the Power_ON LED every 1 second when there is no valid USB connection to the radio.  Also created a new function to flash PTT LEDs. Flashes the active band LED about twice a second to show it is responding to PTT and in TX state.  The PTT Input LED turns on and off following the PTT_Input wire state, it is unaware of any downstream logic.  Flashing the output LEDs is intended to confirm which PTT output is commanded and that happens at the end of the decision logic chain so there is high confidence the correct hardware port is actually operating.  Note that if the USB connection is lost and there was a band active beforehand, any new PTT event will still be processed for that band.  This is desirable in the case there is a T/R relay at a remote preamp, you do not want to Tx into the preamp.
+### 21 Jan 2025
+
+PCBs are done and have shipped today.  Should see them in a few days.   Added code to flash the Power_ON LED every 1 second when there is no valid USB connection to the radio.  Also created a new function to flash PTT LEDs. Flashes the active band LED about twice a second to show it is responding to PTT and in TX state.  The PTT Input LED turns on and off following the PTT_Input wire state, it is unaware of any downstream logic.  Flashing the output LEDs is intended to confirm which PTT output is commanded and that happens at the end of the decision logic chain so there is high confidence the correct hardware port is actually operating.  Note that if the USB connection is lost and there was a band active beforehand, any new PTT event will still be processed for that band.  This is desirable in the case there is a T/R relay at a remote preamp, you do not want to Tx into the preamp.
 
 
 
