@@ -1,4 +1,11 @@
-### Updated Update 23 Jan 2025
+### Updated 24 Jan 2025
+
+I have published the PCB Gerber files, schematic PDFs, and BOM spreadsheets at https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/PCB_files
+
+Discussion on the BOM is at https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/wiki/Bill-Of-Materials
+
+
+### 23 Jan 2025
 
 20 sets of PCBs arrived today early.  
 
