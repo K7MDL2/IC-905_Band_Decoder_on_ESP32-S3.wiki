@@ -40,6 +40,8 @@ PCBs are done and have shipped today.  Should see them in a few days.   Added co
 
 I ordered 20 boards sets. There are 2 PCBs in a set. The main USB decoder and the optional Remote BCD decoder.  Details below.
 
+![{607D6631-7314-49E3-9F55-472D1383CD04}](https://github.com/user-attachments/assets/a0aa3d88-b15c-4850-b688-c8d7c9a086f7)
+
 
 ![image](https://github.com/user-attachments/assets/c45ac161-fed3-427b-8923-41811dce2c08)
 
