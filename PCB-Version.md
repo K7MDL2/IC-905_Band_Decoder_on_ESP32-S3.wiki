@@ -42,21 +42,18 @@ I ordered 20 boards sets. There are 2 PCBs in a set. The main USB decoder and th
 
 ![{607D6631-7314-49E3-9F55-472D1383CD04}](https://github.com/user-attachments/assets/a0aa3d88-b15c-4850-b688-c8d7c9a086f7)
 
+![{92133190-F7FC-4D78-BB2C-387E1D5D7FC4}](https://github.com/user-attachments/assets/57d4dd6b-d8c6-4db0-9313-18c821a7b0fa)
 
 ![image](https://github.com/user-attachments/assets/c45ac161-fed3-427b-8923-41811dce2c08)
-
 
 
 ![image](https://github.com/user-attachments/assets/8823bcb0-a3c8-470e-98d7-2823973be588)
 
 
-
 ![image](https://github.com/user-attachments/assets/1830fb5f-3686-43f5-a908-912749586c1e)
 
 
-
 ![image](https://github.com/user-attachments/assets/c43eb553-e9ce-426f-8317-e2de99b5d294)
-
 
 
 ![image](https://github.com/user-attachments/assets/09e0763f-bfb6-4d9c-b618-8a67f7350bf3)
