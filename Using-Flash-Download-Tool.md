@@ -30,21 +30,19 @@ The main application interface will now open.  The filename boxes will initially
 
 ![image](https://github.com/user-attachments/assets/ac806607-01e8-4fe2-af3a-e75f1196376e)
 
-2. Download the zip file that interests you.  Hopefully the zip file name is self-describing.
+2. Download the folder file containing the precompiled firmware files for your hardware. The folder name is self-describing, I will refer to these as the firmware folder.  The filenames within each firmware folder are normally identical.  The firmware folders are located here:  https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/Precompiled_Builds
 
-The zip files with the precompiled images to flash are here:  https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/Precompiled_Builds
+There is a readme file with the filenames and offset numbers to enter into the tool for 3 files that get downloaded to the CPU. The above application image shows the 3 files.  
 
-The zip file will have a readme file with the filenames and offset numbers to enter into the tool for 3 files that get downloaded to the CPU. The above application image shows the files in the typical firmware zip file.  
+3. Configure the Bootloader file: Click the 3 dots on the 1st line to navigate to your firmware folder and select the bootloader.bin file then enter the offset (the right column) number noted in the Readme file. These could change with board model.
 
-3. Configure the Bootloader file: Click the 3 dots on the 1st line to navigate to your unzipped folder and select the bootloader.bin file then enter the offset (the right column) number noted in the Readme file. These could change with board model.
+4. Configure the Application file: Click the 3 dots on the 2nd line to navigate to your firmware folder and select the IC905_ESP32-S3_PTT_Breakout.bin file then enter the offset number noted in the Readme file.  The name in the firmware folder and associated Readme may be different than what I showed above.
 
-4. Configure the Application file: Click the 3 dots on the 2nd line to navigate to your unzipped folder and select the IC905_ESP32-S3_PTT_Breakout.bin file then enter the offset number noted in the Readme file.  The name in the zip and associated Readme may be different than what I showed above.
-
-5. Configure the Partition Table CSV file: Click the 3 dots on the 3rd line to navigate to your unzipped folder and select the partition-table.bin file then enter the offset number noted in the Readme file.  The zip and associated Readme may be different than mine above. 
+5. Configure the Partition Table CSV file: Click the 3 dots on the 3rd line to navigate to your firmware folder and select the partition-table.bin file then enter the offset number noted in the Readme file.  The name in the firmware folder and associated Readme may be different than mine above. 
 
 6. The radio buttons for SPI Speed should be default at 40MHz.  SPI Mode should be default with DIO.  The DoNotChgBin box is checked.
 
-7. Plug a USB cable into your PC and the CPU UART (often labeled COM) port.  Find the COM port number Windows assigned in Device Manager.   Now select that COM port in the pick list in the lower right corner.   If using a single USB port device then press, or, press and hold for several seconds the reset/boot mode button, to put it into programming mode.  For the M5AtomS3 there is a button on the side you press for at least 3 seconds.  
+7. Plug a USB cable into your PC and the CPU UART, often labeled COM on the CPU silkscreen.  Find the COM port number Windows assigned in Device Manager.  Now select that COM port in the pick list in the lower right corner.  If using a single USB port device then press and hold for several seconds the reset/boot mode button, to put it into programming mode.  For the M5AtomS3 there is a button on the side you press for at least 3 seconds.  If there was something visible on the display before, it should be blank now in programming mode.
 
 8. Set Baud Rate to 115200 Baud.
 
