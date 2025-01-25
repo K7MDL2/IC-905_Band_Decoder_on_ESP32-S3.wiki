@@ -4,14 +4,15 @@ You do not need to install the esp-idf development environment to flash the late
 
 https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html
 
-Using the tool is pretty simple for our needs.  In the repository I will have one or more versioned zip files. The version could just be updates or could be targeted at different hardware. Choose the one you want that matches your hardware and feature needs.  I do not know yet if variations in available hardware will break things.  
+Using the tool is pretty simple for our needs.  In the repository I have firmware folders containing image files you need to upload to the CPU. The folders may be old or new versions for specific hardware. Choose the one that matches your hardware and feature needs.  I do not know yet if variations in available hardware will break things.  
 
-For example, the ESP32-S3-DevKitCV-1 has clones that could have differences. There are variations with none, or different sized PSRAM.  Version 1.1 of the DevKitC board moved the onboard RGB LED from GPIO_35 to GPIO_48 to avoid conflicts with 32KB PSRAM addressing.  We are not using PSRAM in this project should be disabled by default, the GPIO pins should be free.  The RGB LED is only connected if you bridge a pair of solder pads.  Time will tell.  
+For example, the ESP32-S3-DevKitCV-1 has clones that could have differences. There are variations with none, or different sized PSRAM.  Version 1.1 of the DevKitC board moved the onboard RGB LED from GPIO_35 to GPIO_48 to avoid conflicts with 32KB PSRAM addressing.  We are not using PSRAM in this project so it should be disabled by default, the GPIO pins should be free.  The RGB LED is only connected if you bridge a pair of solder pads.
 
 You can see the variations in this table:
 https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide.html#ordering-information
 
-I used this the N16R8 clone variant for my prototype.  It was easy on this board to bridge external 5V onto the USB Host port by soldering a resistor between the 5V and host USB Host port Vbus isolation diodes.
+I used a N16R8 clone variant for my prototype.  It was easy on this board to bridge external 5V onto the USB Host port by soldering a resistor between the 5V and host USB Host port Vbus isolation diodes.
+
 https://www.amazon.com/dp/B0CKXJLP4B?th=1
 
 Assuming you have compatible hardware, lets flash the firmware onto it.
