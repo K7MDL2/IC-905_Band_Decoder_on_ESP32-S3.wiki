@@ -1,4 +1,27 @@
-### Updated 24 Jan 2025
+### Updated 25 Jan 2025
+
+Received all but 1 of the needed parts.  Missing a pair of 3-to-8 line decoder chips used on the Remote board.  Also got one Hammond 14551202BK aluminum box today.  Board fit is perfect.  The D-Sub has 0.5mm clearance worst case, close but also perfect.  The 1/2" long light pipes look like they will work perfectly to allow sliding the board in and out without touching.  Will know for sure after I drill the holes above each LED.  
+
+I was most concerned about captivation screw ears on the pluggable terminal block connectors fitting right.  They do.  In the picture below I have a bottom entry 10-position plug and an 8-position straight entry plug shown.  I used right angle headers on the PCB.  You can use a top entry header if you prefer.  These are 3.5mm pitch Molex parts.   You can skip the captivation screw version if you like, these have plenty of friction requiring a pretty good tug to pull them out.
+
+![20250125_162908](https://github.com/user-attachments/assets/24c393a9-c37f-45b4-a2e4-65763aa3f3bb)
+
+Here are the latest pictures.  Note the 2x20 header pin is not required, it is for future separated IO module.
+
+![20250125_160846](https://github.com/user-attachments/assets/6b836dd9-0713-4337-972b-3eccf0ca3570)
+
+![20250125_160852](https://github.com/user-attachments/assets/8a6dc900-d7d2-42cf-a8b8-245a508b040f)
+
+![20250125_160907](https://github.com/user-attachments/assets/0e80e564-6903-49f9-a5ca-da784db78c56)
+
+![20250125_163423](https://github.com/user-attachments/assets/6e31cbc5-b0d4-44e1-a105-5222531a11fb)
+
+![20250125_163505](https://github.com/user-attachments/assets/0a4632cc-9c20-457e-b1ec-1a3c71137001)
+
+![20250125_163659](https://github.com/user-attachments/assets/b20f718a-12bf-47dd-a387-27873e16abc1)
+
+
+### 24 Jan 2025
 
 I have published the PCB Gerber files, schematic PDFs, and BOM spreadsheets at https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/PCB_files
 
