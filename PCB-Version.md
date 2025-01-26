@@ -35,6 +35,12 @@ Below shows 5mm long pieces of shrink tube slipped over each LED and then heat s
 You can skip the light pipes and use long LED leads with LED spacers, or do what I did in the prototype and used a piece of
 proto board with the LEDs mounted tight to the board and use long leads to space the board up so the LEDs almost touch the case. The board keeps them aligned and sturdy.
 
+
+Do not forget to install the 1K resistor across the 2 diodes to supply the required 5V on the USB host port.
+
+![20250125_215818](https://github.com/user-attachments/assets/8fe49073-bba6-4fbc-80fd-5fcc67290130)
+
+
 ### 24 Jan 2025
 
 I have published the PCB Gerber files, schematic PDFs, and BOM spreadsheets at https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/PCB_files
