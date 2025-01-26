@@ -20,6 +20,20 @@ Here are the latest pictures.  Note the 2x20 header pin is not required, it is f
 
 ![20250125_163659](https://github.com/user-attachments/assets/b20f718a-12bf-47dd-a387-27873e16abc1)
 
+Here I have drilled the case with 8x .101" (7/64) holes for the 1/2" long LED light pipes.  I think they work OK.  The first hole is 20mm from the front edge, and 26mm from the long side edge, so they are directly above the LEDs.  The LEDs are 0.200" apart.
+
+![20250125_211632](https://github.com/user-attachments/assets/77709509-d49c-413f-882f-8371cfe217d0)
+
+![20250125_211907](https://github.com/user-attachments/assets/c03e07d2-ac69-4ee8-860c-d5dccd3fc0fb)
+
+I used a piece of prototype (aka vectorboard) as a drill jig.  The idea is I drill the first hole, then the last hole in the case and the proto board, stick a light pipe into each hole to hold the proto board in alignment, then drill through both the proto board and case for the remaining 6 holes in between.  As you may notice I was slightly off the mark placing the hole at one end. You only get one shot at getting it right.  I think it is worth the time to make a drill jig with some kind of durable material like aluminum flat bar or HPDE.  You can make your mistakes on that then use it when you finally get the holes right.  I thought I could skip that step if I was really careful...
+
+Below shows 5mm long pieces of shrink tube slipped over each LED and then heat shrunk so they stay in place. Don't melt the LEDs!  This reduces incidental light pickup by the close spaced LEDs.
+
+![20250125_213328](https://github.com/user-attachments/assets/b311632f-3208-414b-98e9-4961f8cb5eaf)
+
+You can skip the light pipes and use long LED leads with LED spacers, or do what I did in the prototype and used a piece of
+proto board with the LEDs mounted tight to the board and use long leads to space the board up so the LEDs almost touch the case. The board keeps them aligned and sturdy.
 
 ### 24 Jan 2025
 
