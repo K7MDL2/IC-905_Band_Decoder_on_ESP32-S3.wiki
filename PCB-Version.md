@@ -6,7 +6,7 @@ I was most concerned about captivation screw ears on the pluggable terminal bloc
 
 ![20250125_162908](https://github.com/user-attachments/assets/24c393a9-c37f-45b4-a2e4-65763aa3f3bb)
 
-Here are the latest pictures.  Note the 2x20 header pin is not required, it is for future separated IO module.
+Here are the latest pictures.  Note the 2x20 header pin is not required, it is for future separated IO module.  I used axial lead bypass capacitors since I had a bag of them I wanted to use up.
 
 ![20250125_160846](https://github.com/user-attachments/assets/6b836dd9-0713-4337-972b-3eccf0ca3570)
 
