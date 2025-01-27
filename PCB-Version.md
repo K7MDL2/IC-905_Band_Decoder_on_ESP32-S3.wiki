@@ -14,6 +14,8 @@ Here are the latest pictures.  Note the 2x20 header pin is not required, it is f
 
 ![20250125_160907](https://github.com/user-attachments/assets/0e80e564-6903-49f9-a5ca-da784db78c56)
 
+The optional 1/8" jack is not used today, it is not even wired to anything.  I would leave it out for now.  It is very close to the D-Sub but the connectors with shells I have do fit, they just barely touch.
+
 ![20250125_163423](https://github.com/user-attachments/assets/6e31cbc5-b0d4-44e1-a105-5222531a11fb)
 
 ![20250125_163505](https://github.com/user-attachments/assets/0a4632cc-9c20-457e-b1ec-1a3c71137001)
