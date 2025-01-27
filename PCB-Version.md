@@ -1,8 +1,8 @@
 ### Updated 25 Jan 2025
 
-Received all but 1 of the needed parts.  Missing a pair of 3-to-8 line decoder chips used on the Remote board.  Also got one Hammond 14551202BK aluminum box today.  Board fit is perfect.  The D-Sub has 0.5mm clearance worst case, close but also perfect.  The 1/2" long light pipes look like they will work perfectly to allow sliding the board in and out without touching.  Will know for sure after I drill the holes above each LED.  
+Received all but 1 of the needed parts.  Missing a pair of 3-to-8 line decoder chips used on the Remote board.  Also got one Hammond 1455J1202BK aluminum box today.   The 1202BK is black with plastic end panels. The 1455J1201BK variant has aluminum end panels.  I placed an order for aluminum flanged end panels. They are about $18 a pair, almost as much as the box but will make mounting easier.  PC Board fit is perfect. The D-Sub has 0.5mm clearance worst case, close but also perfect.  The 1/2" long light pipes work as planned and allow sliding the board in and out without touching the LEDs.
 
-I was most concerned about captivation screw ears on the pluggable terminal block connectors fitting right.  They do.  In the picture below I have a bottom entry 10-position plug and an 8-position straight entry plug shown.  I used right angle headers on the PCB.  You can use a top entry header if you prefer.  These are 3.5mm pitch Molex parts.   You can skip the captivation screw version if you like, these have plenty of friction requiring a pretty good tug to pull them out.
+I was most concerned about captivation screw ears on the pluggable terminal block connectors fitting right on the Remote Decoder board.  They do.  In the picture below I have a bottom entry 10-position plug and an 8-position straight entry plug shown.  I used right angle headers on the PCB.  You can use a top entry header, or straight entry plugs as you prefer.  These are 3.5mm pitch Molex parts.  You can skip the captivation screw version if you like, these have plenty of friction requiring a pretty good tug to pull them out.
 
 ![20250125_162908](https://github.com/user-attachments/assets/24c393a9-c37f-45b4-a2e4-65763aa3f3bb)
 
