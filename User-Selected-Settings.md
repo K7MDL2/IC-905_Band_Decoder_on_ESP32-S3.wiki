@@ -36,3 +36,14 @@ The IC905_ESP32-S3_PTT_Breakout.h file has several user customizable values that
 
     //#define RGB_LED_PIN 48       // RGB LED on DevKitC-1 is GPIO48
 
+    //#define ATOMS3                // Compile with setting for the M5Stack M5AtomS3 which features a color LCD
+
+    //#define PROTOTYPE           // PIN and ADC assignments unique to the prototype build
+
+    #define CIV_SERIAL            // Pass through CI_V bus data on serial (USB or analog) between radio and PC
+  
+    #define UART_DEBUG            // 3rd Serial channel for debugging radio CI-V to Radio bridging. Using Pins 21 and 47.
+                                  // This could also be wired to the 1/8" audio jack and used for USB to Analog CI-V bridge 
+                                  // with some more work. 
+
+
