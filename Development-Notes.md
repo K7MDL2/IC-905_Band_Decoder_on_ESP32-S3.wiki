@@ -1,4 +1,15 @@
-### Updated January 14, 2025
+### Updated January 27, 2025
+
+Most changes since last update are related to reassigning pins for the PCB.  The first board set is assembled and in the Hammond enclosure, working good.
+
+Today I reworked the incomplete PC_PASSTHROUGH feature with a simpler approach using basic non-USB UART example code on the pins that feed the USB-UART port. I created a 2nd instance of that for a 3rd Serial port on pins 21 and 47 allowing debug messages via a FTDI TTL to USB converted without interfering with CI-V traffic on the 2 USB serial ports.   I initially added RGB LED color code for tracking how far certain messages were getting but that was too confusing.  The serial messages are much better.
+
+The 3rd port may be useful in the future as a bridge to a CI_V analog interface via the 1/8" audio jack on the back panel.  Some level shifting circuitry is required, plenty of room inside to add that on a small board.
+
+When you activate #define CIV_SERIAL debug is shut off after initialization and all CI-V traffic is passed in full between the 2 USB ports.  I pick off frequency related messages from both directions in case it is not echoed back.  This showed as an issue when testing with wfView which uses Band Stack Registers to change bands.  wfView also pulls scope data through the CI-V messages (0x27) so there is a lot of traffic.  Using wfView UI manual polling option will help if it gets slowed down.  Some more perf tuning is needed.  WSJT-X appears quite happy, response is snappy after tuning some multitasking delays.
+
+
+### January 14, 2025
 
 Now works with any radio CI-V address and USB VID/PID combo.  CI-V address is detected at startup.  You enable it by setting the radio address = 0.  You can still specify a particular address if you want.
 
