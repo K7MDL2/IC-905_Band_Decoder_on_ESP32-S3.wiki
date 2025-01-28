@@ -4,16 +4,32 @@ Updated 24 January 2025
 
 BOM files, Gerber PCB files, and schematics for each board are located in https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/PCB_files
 
-Not some parts are Do Not Install or wire jumpers instead of 0ohm resistors.   For some empty SMD resistor pads to a ULN2803A, and the 2x20 header pin holes on the main board, there are shorting traces.  
+### Note some parts are Do-Not-Install
 
-On the Remote board, replacing the wire jumpers at R1-4 allow using the inputs at voltages higher than 5V.   On the USB board, you can cut the shorted resistor pads to isolate the unused ULN2803A inputs to use them for something else.  The outputs are not connected to anything, you can solder wires to the pin pads on the bottom of the PCB and run them out to your new loads.
+Remote Board:
+Wire jumpers are used instead of resistors for R1-R4.  The ULN2803A inputs are designed for 3-5V drive.  You can use different versions of the ULN2803(x) that handle different input voltage ranges and/or use resistors of appropriate value when you want to drive the inputs >5V.   There are some unused driver inputs.  The PCB traces grounding their inputs are exposed on the top side so they can easily be cut if you want to use them for something else.
+
+![{DDA63826-C11A-45F7-BAAA-2CF350DFA589}](https://github.com/user-attachments/assets/51e5c1da-6828-4852-a659-ad1f6b940904)
+
+
+USB board:
+The 3x SMD resistor pads to a ULN2803A have shorting traces.  You can cut these traces and tack in wiring if you want to use these 3 unused drivers. The outputs are not connected to anything, you can solder wires to the pin pads on the bottom of the PCB and run them out to your new loads.
+
+![{4C37785B-A95C-4805-B801-5CAD4132126C}](https://github.com/user-attachments/assets/2b297668-ee10-4ce5-9c89-193deb4d15d4)
+
+
+The 2x20 header U5 is not required and all pin pairs have shorting traces.  The IO section of the board can be cut between the rows if needed and replaced with a different IO board if one is ever designed.  Or the traces can be cut and jumper wires used to connector to an alternate IO driver board or module.
+
+J6 is a stereo headphone jack. There is no need to install this today.  This was added for possible future use as a CI-V analog bridge.  I jumper wired the jack to pins 21 and 47 for a 3rd UART channel for debugging the USB-to-USB bridge feature.  The pins are TTL level so adapters are normally required for such usage.  There are jumper pads next to the jack for any use you have.
+
+![{B4EF05DD-57BC-4228-901D-6E9824C66915}](https://github.com/user-attachments/assets/4940b7de-fa97-4d1b-b30f-2b5aa74041e8)
 
 
 ## Enclosure for the USB Decoder
 
-I have designed a 120mm x 74mm PCB sized to slide into Hammond 1455J1202BK aluminum box.  It has 8 LEDs on the PCB. You will have to make holes in the end plates for the connectors and drill 8 holes for the LED's light pipes positioned over those LEDs. I decided to use 8 LEDs for status rather than an OLED display, but one can be added later using the ic2 bus connector on the PCB.
+I sized the 120mm x 74mm PCB to slide into a Hammond 1455J1202BK aluminum box.  There are 8x LEDs on the PCB. You will have to drill 8 holes for the LED's light pipes positioned over those LEDs. I decided to use 8 LEDs for status rather than an OLED display, but one can be added later using the ic2 bus connector on the PCB.  You will also need to make holes in the end plates for the connectors.
 
-The optional Remote BCD Decoder board does not have an enclosure.  It has 1 power on LED and 3 mounting holes for 6/32 screws in the housing of your choice.  It is a small 40mm x 140mm.
+The optional Remote BCD Decoder board does not have an enclosure.  It has 1 power on LED and 3 mounting holes for 6/32 screws in the housing of your choice.  It is a small at 40mm x 140mm.
 
 ## CPU Module
 
