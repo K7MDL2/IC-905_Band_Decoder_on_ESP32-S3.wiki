@@ -1,8 +1,16 @@
 The Remote BCD Band Decoder board has a 12V power jack (optional), and 3 pluggable terminal blocks.
 
+Here is the V1.1 board with silkscreen pin labels visible
+
+![{FB11F5EA-80AD-414C-BBFE-214618959ADD}](https://github.com/user-attachments/assets/c914d146-802d-4479-8203-821f9e806dde)
+
 Looking at the connectors, left to right
 
+------------------
+
 DC2 12V optional power input. 12V may also be supplied through J2 or J3.
+
+------------------
 
 J2 Inputs - left side next to DC2, 8 pins
 
@@ -34,6 +42,7 @@ Here is the truth table for the decoder ship.  Again, both PTT and Band decoder 
 
 ![{4E6B36EA-04E2-4533-973F-909006F90BBF}](https://github.com/user-attachments/assets/db099dcd-e5ec-4f8a-b406-4878b038abea)
 
+------------------
 
 J4 PTT Outputs - middle, 10 pins
 
@@ -59,6 +68,7 @@ GND
 
 24V
 
+------------------
 
 J3 Band Outputs - right side, 10 pins
 
@@ -84,9 +94,7 @@ GND
 
 12V
 
-Here is the V1.1 board with silkscreen pin labels visible
-
-![{FB11F5EA-80AD-414C-BBFE-214618959ADD}](https://github.com/user-attachments/assets/c914d146-802d-4479-8203-821f9e806dde)
+------------------
 
 You can calculate the input value by this formula
 (7 - (I - 1) = X     
