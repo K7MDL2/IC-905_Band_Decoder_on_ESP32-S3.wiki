@@ -121,8 +121,9 @@ Use these values to customize the Decoder output values for Band and PTT.   Refe
 
 I have already set up an alternate table for this BCD coding. Setting #define REMOTE_BOARD in the code and recompiling will activate these patterns on the first four of the 6 outputs on the USB decoder.  Outputs 1-3 are A, B and C for band select.  Output 4 will be PTT.  
 
-![{73C88061-D0E5-447A-AD3B-5C511759EA08}](https://github.com/user-attachments/assets/a8d651cc-3c95-4b46-b098-92bc75c2b4b5)
+This is the custom BCD values set in Decoder.h for the remote board.  It takes into account the inversion in the USB decoder side.
 
+![{702D65CF-203A-44A3-BF27-1CAE93819154}](https://github.com/user-attachments/assets/f60c43a5-de73-47e9-bcd7-345a4e226836)
 
 I expect to have precompiled images available for stable builds.
 
