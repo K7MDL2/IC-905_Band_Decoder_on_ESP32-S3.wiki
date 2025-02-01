@@ -37,6 +37,14 @@ Trace cuts are marked in red on this unassembled V1.0 PCB for U4 and U5 area
 
 Wire jumpers on the bottom of a V1.0 PCB
 
-reserved for pic
+There are 3 pairs of jumpers.  I used standard PVC solid wire from my junk box.  The insulation melts very easily.  A better option is Teflon (PTFE) insulated wire but all of my stuff is stranded so I went with the PVC.  Once upon a time I had very fine gauge Teflon wire-wrap wire which was perfect for such jobs.
 
+![V1 0 - trace mods 1](https://github.com/user-attachments/assets/1ecbf82f-de18-401f-a58b-8157205e06ab)
 
+A close up of the left side.  Note the wires on RN1 are tacked onto pins 3 and 4.  Pin 2 already has a good trace.
+
+![V1 0 - trace mods 2](https://github.com/user-attachments/assets/9dd7005c-ec05-4f61-8c7a-33f2187d1f08)
+
+Close up of the right side jumpers.  
+
+![V1 0 - trace mods 3](https://github.com/user-attachments/assets/8103fdad-4b51-4c4a-a153-252d9c482b22)
