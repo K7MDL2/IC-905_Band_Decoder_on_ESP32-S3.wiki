@@ -1,6 +1,6 @@
 The Remote BCD Band Decoder board has a 12V power jack (optional), and 3 pluggable terminal blocks.
 
-Here is the V1.1 board with silkscreen pin labels visible
+Here is the V1.1 board with silkscreen pin labels visible.  Connectors on the V1 are the same, just missing the labels.
 
 ![{FB11F5EA-80AD-414C-BBFE-214618959ADD}](https://github.com/user-attachments/assets/c914d146-802d-4479-8203-821f9e806dde)
 
