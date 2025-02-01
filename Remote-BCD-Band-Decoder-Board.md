@@ -95,15 +95,26 @@ where I is the input value, ranges from 0 to 7.
 
 Example:
 
+The number 7 is a binary 111.  All inputs HIGH you get 7 on the input.  (7-(7-1)) = Band 1 active
+
 The number 5 is a binary 101.  Ground input B you get 5 on the input.  (7-(5-1)) = Band 3 active
 
 The number 1 is a binary 001.  Ground input C and B you get 1 on the input.  (7-(1-1)) = Band 7 active
 
 The number 3 is a binary 011.  Ground input C you get 3 on the input.  (7-(3-1)) = Band 5 active
 
+If PTT is the 4th bit from the radio side controller wiring, then issue a 0x07 pattern to ground bit 4 activating PTT for the active band at the time.
+
 ------------------
 
 In summary, all inputs open = Band 1 (144 for the 905).   All grounded = Band 8.  Grounding input A activates output 2 (430 on the 905). 
 
-Use these values to customize the Decoder output values for Band and PTT.
+Use these values to customize the Decoder output values for Band and PTT.   Refer to https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/wiki/Configuring-custom-output-patterns for a bit of explanation on where and how to edit these values.  
+
+I have already set up an alternate table for this BCD coding. Setting #define REMOTE_BOARD in the code and recompiling will activate these patterns on the first four of the 6 outputs on the USB decoder.  Outputs 1-3 are A, B and C for band select.  Output 4 will be PTT.  
+
+![{73C88061-D0E5-447A-AD3B-5C511759EA08}](https://github.com/user-attachments/assets/a8d651cc-3c95-4b46-b098-92bc75c2b4b5)
+
+
+I expect to have precompiled images available for stable builds.
 
