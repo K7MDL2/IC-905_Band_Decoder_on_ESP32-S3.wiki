@@ -42,8 +42,9 @@ The IC905_ESP32-S3_PTT_Breakout.h file has several user customizable values that
 
     #define CIV_SERIAL            // Pass through CI_V bus data on serial (USB or analog) between radio and PC
   
-    #define UART_DEBUG            // 3rd Serial channel for debugging radio CI-V to Radio bridging. Using Pins 21 and 47.
+    //#define UART_DEBUG            // 3rd Serial channel for debugging radio CI-V to Radio bridging. Using Pins 21 and 47.
                                   // This could also be wired to the 1/8" audio jack and used for USB to Analog CI-V bridge 
                                   // with some more work. 
 
+    #define REMOTE_BOARD          // Use BCD output patterns instead of 1 of 6 to control the Remote BCD Band Decoder PCB.
 
