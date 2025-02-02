@@ -6,7 +6,7 @@ Some firmware changes include fixing USB init so it should now work with an IC-9
 
 Created #define REMOTE_BOARD to change the band outputs to 3-line BCD over the 1st 3 outputs (pins 1-3) and PTT for all bands is output on the 1st line of the PTT outputs (pin 7)
 
-### Updated 27 Jan 2025
+### 27 Jan 2025
 
 Carved out the Hammond box plastic endplates.  They are fairly thick which required cutting clearance holes around the D-Sub retaining jackscrews. It is soft plastic which is easy to cut but also hard to cut/file cleanly.  I plan to use the aluminum flanged end plates on order.   Pictured below is the prototype and the PCB version side by side.
 
