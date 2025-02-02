@@ -1,3 +1,11 @@
+### Updated 1 Feb 2025
+
+Some trace cuts and wire jumpers needed on the Remote Decoder board.  Also changed CN1 to 220ohm for a stronger pullup.  See the Wiki pages detail the Remote board modification for details.  Outputs follow the inputs.  See Remote Board Wiki for input patterns to activate the outputs.   A V1.1 Remote board is published with the corrections for future board orders.
+
+Some firmware changes include fixing USB init so it should now work with an IC-9700, the Power LED now is OFF if no USB connection, flashing for USB connection but No CI-V radio address detected, and solid when all is good.    
+
+Created #define REMOTE_BOARD to change the band outputs to 3-line BCD over the 1st 3 outputs (pins 1-3) and PTT for all bands is output on the 1st line of the PTT outputs (pin 7)
+
 ### Updated 27 Jan 2025
 
 Carved out the Hammond box plastic endplates.  They are fairly thick which required cutting clearance holes around the D-Sub retaining jackscrews. It is soft plastic which is easy to cut but also hard to cut/file cleanly.  I plan to use the aluminum flanged end plates on order.   Pictured below is the prototype and the PCB version side by side.
