@@ -54,6 +54,7 @@ Below shows 5mm long pieces of shrink tube slipped over each LED and then heat s
 You can skip the light pipes and use long LED leads with LED spacers, or do what I did in the prototype and used a piece of
 proto board with the LEDs mounted tight to the board and use long leads to space the board up so the LEDs almost touch the case. The board keeps them aligned and sturdy.
 
+### 1K Resistor mod to CPU board for 5V Host Port power
 
 Do not forget to install the 1K resistor across the 2 diodes to supply the required 5V on the USB host port.
 
@@ -94,9 +95,6 @@ Updated the firmware for the new GPIO pin assignments.  #define PROTOTYPE switch
 ### 21 Jan 2025
 
 PCBs are done and have shipped today.  Should see them in a few days.   Added code to flash the Power_ON LED every 1 second when there is no valid USB connection to the radio.  Also created a new function to flash PTT LEDs. Flashes the active band LED about twice a second to show it is responding to PTT and in TX state.  The PTT Input LED turns on and off following the PTT_Input wire state, it is unaware of any downstream logic.  Flashing the output LEDs is intended to confirm which PTT output is commanded and that happens at the end of the decision logic chain so there is high confidence the correct hardware port is actually operating.  Note that if the USB connection is lost and there was a band active beforehand, any new PTT event will still be processed for that band.  This is desirable in the case there is a T/R relay at a remote preamp, you do not want to Tx into the preamp.
-
-
-
 
 20 January 2025 - These are the 2D and 3D images of the PCBs I ordered on 20-Jan-2025.  Should have them around Jan 30th.  I also ordered hardware from DigiKey to build a couple of these and see if it all worked out as planned.  There are several differences from the prototype build.    
 
