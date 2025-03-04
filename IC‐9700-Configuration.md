@@ -42,6 +42,6 @@ Note 8 from the IC-9700 manual:
 
 Optional for USB Keying (applied to all radio models)
 
-CI-V USB Keying to sequence amplifier and relays.  You can connect a footswitch or microphone switch to the PTT In jack on the Decoder and the Decoder will apply USB DTR signal to the radio causing it to key up.  With some time delay added in the decoder this will hold off RF from the radio for a period of time, letting the downstream amps, transverters, and preamp relays settle before RF flows preventing hot switching.
+CI-V USB Keying can be used to sequence amplifier and relays.  You can connect a footswitch or microphone switch to the PTT In jack on the Decoder and the Decoder will apply USB DTR signal to the radio causing it to key up.  If some time delay added in the decoder (it is 0 today) this will hold off RF from the radio for a period of time, letting the downstream amps, transverters, and preamp relays settle before RF flows preventing hot switching.  If there is interest, designated IO pins could be sequenced also.
 
     SET > Connectors > USB SEND/Keying > USB SEND > USB (A) DTR
