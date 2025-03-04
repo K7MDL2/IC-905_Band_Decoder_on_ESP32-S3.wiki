@@ -1,4 +1,12 @@
-There is a Precompiled builds folder that contains one or more sub-folders with 4 files in each.  One is a readme that contains a list of the filenames and the offsets needed to use the Flash Download Tool.   See https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/wiki/Using-Flash-Download-Tool for how to use the tool with these files.
+There is a Precompiled builds folder that contains one or more sub-folders with 4 files in each.  
+
+    https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/tree/main/Precompiled_Builds
+
+One is a readme that contains a list of the filenames and the offsets needed to use the Flash Download Tool.   See the below Wiki page for how to use the tool with these files.
+
+    https://github.com/K7MDL2/IC-905_Band_Decoder_on_ESP32-S3/wiki/Using-Flash-Download-Tool
+
+
 
 Over time there will be several folders to choose from.   Below are key items to look for.
 
