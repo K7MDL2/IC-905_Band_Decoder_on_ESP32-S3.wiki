@@ -30,19 +30,18 @@ CI-V Address = A2h
     SET > Connectors > CI-V > CI-V Address > A2h
 
 
-
 Note 8 from the IC-9700 manual:
 
      When you use the [USB] port, select “Unlink from 
-   [REMOTE]” in the “CI-V USB port” item, and select 
-   “115200” in the “CI-V Baud Rate” item.
-    MENU »SET > Connectors > CI-V
-    You can use the [LAN] port, regardless of those settings.
+     [REMOTE]” in the “CI-V USB port” item, and select 
+     “115200” in the “CI-V Baud Rate” item.
+     MENU »SET > Connectors > CI-V
+     You can use the [LAN] port, regardless of those settings.
      You cannot use the [REMOTE] terminal, regardless of 
-   those settings
+     those settings
 
-* Optional for USB Keying (applied to all radio models)
+Optional for USB Keying (applied to all radio models)
 
-CI-V USB Keying to sequence amplifier and relays.  You can connect a footswitch or microphone switch to the PTT In jack on the Decoder and the Decoder will apply USB DTR signal o the radio causing it to key up.  With some time delay added in the decoder this will hold off RF from the radio for a period of time, letting the downstream amps, transverters, and preamp relays settle before RF flows preventing hot switching.
+CI-V USB Keying to sequence amplifier and relays.  You can connect a footswitch or microphone switch to the PTT In jack on the Decoder and the Decoder will apply USB DTR signal to the radio causing it to key up.  With some time delay added in the decoder this will hold off RF from the radio for a period of time, letting the downstream amps, transverters, and preamp relays settle before RF flows preventing hot switching.
 
     SET > Connectors > USB SEND/Keying > USB SEND > USB (A) DTR
